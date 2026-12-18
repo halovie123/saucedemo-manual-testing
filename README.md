@@ -76,29 +76,28 @@ Screenshots below are **original evidence extracted from the existing test-case 
 | **BUG_003 / SD-10** | Minor | `problem_user`: all product cards show the same incorrect dog image. | [Incorrect product images](screenshots/BUG_003_incorrect_product_images.png) |
 | **BUG_006 / SD-13** | Critical | `problem_user`: typing in the Last Name field affects First Name, blocking normal checkout. | [Checkout input evidence](screenshots/BUG_006_checkout_name_input.png) |
 
-**Jira board screenshot:** Not included in the verified source files. Add your actual Jira Scrum-board image at `screenshots/jira-sprint-board.png` before final submission; see [screenshots instructions](screenshots/README.md). Do not substitute a fabricated screenshot.
+**Jira Scrum board:** Stories are linked to the Epic `SD-1 Swag Labs testing` and tracked through To Do, In Progress, and Done.
+
+![Jira Scrum board of the SauceDemo project](screenshots/jira-sprint-board.png)
 
 ## Deliverables
 
 ```text
-manual-testing-saucedemo/
+saucedemo-manual-testing/
 ├── README.md
-├── test-plan/
-│   └── Test_Plan.pdf
-├── test-cases/
-│   └── Saucedemo_TestCases.xlsx
-├── reports/
-│   └── Test_Summary_Report.pdf
+├── Test_Plan.pdf
+├── Saucedemo_TestCases.xlsx
+├── Test_Summary_Report.pdf
 └── screenshots/
     ├── README.md
     ├── BUG_001_empty_cart_checkout.png
     ├── BUG_001_order_confirmation.png
     ├── BUG_003_incorrect_product_images.png
     ├── BUG_006_checkout_name_input.png
-    └── jira-sprint-board.png  # add the authentic Jira screenshot
+    └── jira-sprint-board.png
 ```
 
-The last line is a **required follow-up asset** and is intentionally absent from the package until an authentic image is provided. The `test-cases` workbook contains the detailed RTM, BugReports, and execution history.
+`Saucedemo_TestCases.xlsx` contains the test cases, RTM, bug reports, and execution history.
 
 Original working documents: [Test Plan (Google Docs)](https://docs.google.com/document/d/1qDFjcmVy5oGG22HZnLXAYfEStl3pQzyDXRRV5QkfQC8/edit) · [Test Cases / RTM (Google Sheets)](https://docs.google.com/spreadsheets/d/1RohdAC92pyPIa1F65Ztnpomn5BitYWi59uj_60wFYho/edit).
 
